@@ -1,0 +1,286 @@
+{
+  "title": "HS-HNCS Pure (XHS Target)",
+  "bin": "hs_hncs_pure_16x16x16.bin",
+  "bytes": 32768,
+  "neutral_diag_8bit": [
+    0.0,
+    17.0,
+    35.87,
+    52.99,
+    70.74,
+    86.87,
+    102.87,
+    119.12,
+    135.81,
+    153.62,
+    172.49,
+    190.55,
+    208.42,
+    225.67,
+    242.48,
+    255.0
+  ],
+  "neutral_monotonic": true,
+  "smoothness": {
+    "max_deviation_neighbor_jump_8bit": 36.055,
+    "p99_deviation_neighbor_jump_8bit": 17.0,
+    "d2_curvature_rms_8bit": 2.489,
+    "max_neutral_axis_cast_8bit": 0.0
+  },
+  "anatomy_17_srgb": {
+    "black": 0.0,
+    "mid_gray_out": 0.4994,
+    "white": 1.0,
+    "toe": 1.041,
+    "mid": 1.007,
+    "shoulder": 0.944,
+    "max_2nd_diff_17": 0.2114,
+    "max_2nd_diff_17_interior": 0.0793,
+    "chroma_overall": 0.999,
+    "chroma_by_L": {
+      "0.2-0.4": 1.001,
+      "0.4-0.6": 1.023,
+      "0.6-0.8": 1.024,
+      "0.8-1.0": 0.918
+    },
+    "hue_rot_deg": {
+      "Red": 2.4,
+      "Skin": 4.4,
+      "Yellow": 2.9,
+      "Green": 1.1,
+      "Cyan": -2.4,
+      "Blue": 1.0,
+      "Violet": -0.2
+    },
+    "shadow_neutral_max_ab": 0.00129,
+    "highlight_neutral_at_L": {
+      "L": 0.817,
+      "a": -6e-05,
+      "b": 7e-05
+    }
+  },
+  "anatomy_v3_ref": {
+    "black": 0.0,
+    "mid_gray_out": 0.4963,
+    "white": 1.0,
+    "toe": 1.015,
+    "mid": 1.017,
+    "shoulder": 0.951,
+    "max_2nd_diff_17": 0.1385,
+    "max_2nd_diff_17_interior": 0.0435,
+    "chroma_overall": 0.934,
+    "chroma_by_L": {
+      "0.2-0.4": 0.919,
+      "0.4-0.6": 0.937,
+      "0.6-0.8": 0.952,
+      "0.8-1.0": 0.874
+    },
+    "hue_rot_deg": {
+      "Red": 3.9,
+      "Skin": 8.6,
+      "Yellow": 0.4,
+      "Green": -4.6,
+      "Cyan": -3.2,
+      "Blue": 1.1,
+      "Violet": 1.5
+    },
+    "shadow_neutral_max_ab": 0.0025,
+    "highlight_neutral_at_L": {
+      "L": 0.815,
+      "a": -1e-05,
+      "b": 0.00021
+    }
+  },
+  "heldout_vs_phocus423": {
+    "6500K": {
+      "fit_med": 0.492,
+      "v3_vs_phocus_med": 1.156,
+      "pure_vs_phocus_med": 2.008
+    },
+    "5500K": {
+      "fit_med": 0.401,
+      "v3_vs_phocus_med": 1.02,
+      "pure_vs_phocus_med": 1.934
+    },
+    "4200K": {
+      "fit_med": 0.675,
+      "v3_vs_phocus_med": 1.183,
+      "pure_vs_phocus_med": 1.872
+    }
+  },
+  "real_146_x2d_daylight": {
+    "n_patches": 30819,
+    "v3_med_dE": 2.48,
+    "pure_med_dE": 2.717
+  },
+  "patches_14": {
+    "Warm Skin": {
+      "hs_v3": {
+        "dH": 4.2,
+        "dS_pct": -2.2,
+        "dV_pct": -0.2
+      },
+      "hs_pure": {
+        "dH": 2.5,
+        "dS_pct": -2.0,
+        "dV_pct": 0.4
+      }
+    },
+    "Fair Skin": {
+      "hs_v3": {
+        "dH": 4.7,
+        "dS_pct": -7.6,
+        "dV_pct": 0.1
+      },
+      "hs_pure": {
+        "dH": 3.5,
+        "dS_pct": -6.1,
+        "dV_pct": 0.5
+      }
+    },
+    "Honey Wood": {
+      "hs_v3": {
+        "dH": 4.7,
+        "dS_pct": -4.3,
+        "dV_pct": -3.1
+      },
+      "hs_pure": {
+        "dH": 2.8,
+        "dS_pct": -3.7,
+        "dV_pct": -0.1
+      }
+    },
+    "Anya Pink": {
+      "hs_v3": {
+        "dH": 2.8,
+        "dS_pct": -6.1,
+        "dV_pct": -1.5
+      },
+      "hs_pure": {
+        "dH": 1.9,
+        "dS_pct": -3.3,
+        "dV_pct": -0.9
+      }
+    },
+    "Anya Yellow": {
+      "hs_v3": {
+        "dH": 1.4,
+        "dS_pct": -6.2,
+        "dV_pct": 1.8
+      },
+      "hs_pure": {
+        "dH": 1.9,
+        "dS_pct": -4.6,
+        "dV_pct": 1.7
+      }
+    },
+    "Crimson Red": {
+      "hs_v3": {
+        "dH": 1.9,
+        "dS_pct": 2.0,
+        "dV_pct": -8.6
+      },
+      "hs_pure": {
+        "dH": 1.5,
+        "dS_pct": 0.2,
+        "dV_pct": -5.1
+      }
+    },
+    "Green Leaf": {
+      "hs_v3": {
+        "dH": -15.0,
+        "dS_pct": -8.0,
+        "dV_pct": 3.1
+      },
+      "hs_pure": {
+        "dH": 7.6,
+        "dS_pct": 8.8,
+        "dV_pct": 6.6
+      }
+    },
+    "Teal Dress": {
+      "hs_v3": {
+        "dH": -2.3,
+        "dS_pct": -10.5,
+        "dV_pct": -0.5
+      },
+      "hs_pure": {
+        "dH": -1.2,
+        "dS_pct": 2.3,
+        "dV_pct": 1.2
+      }
+    },
+    "Sky Blue": {
+      "hs_v3": {
+        "dH": 2.9,
+        "dS_pct": 0.4,
+        "dV_pct": -6.9
+      },
+      "hs_pure": {
+        "dH": 0.8,
+        "dS_pct": 12.5,
+        "dV_pct": -3.1
+      }
+    },
+    "Cobalt Bag": {
+      "hs_v3": {
+        "dH": -2.5,
+        "dS_pct": 19.9,
+        "dV_pct": -20.7
+      },
+      "hs_pure": {
+        "dH": -6.7,
+        "dS_pct": 28.9,
+        "dV_pct": -6.7
+      }
+    },
+    "Sunset Glow": {
+      "hs_v3": {
+        "dH": 4.6,
+        "dS_pct": -4.8,
+        "dV_pct": -1.2
+      },
+      "hs_pure": {
+        "dH": 3.3,
+        "dS_pct": -4.3,
+        "dV_pct": -0.4
+      }
+    },
+    "Shadow Wood": {
+      "hs_v3": {
+        "dH": 4.9,
+        "dS_pct": -1.4,
+        "dV_pct": -1.8
+      },
+      "hs_pure": {
+        "dH": 3.0,
+        "dS_pct": -4.2,
+        "dV_pct": 2.3
+      }
+    },
+    "Dark Foliage": {
+      "hs_v3": {
+        "dH": -8.1,
+        "dS_pct": -11.6,
+        "dV_pct": 7.4
+      },
+      "hs_pure": {
+        "dH": 2.3,
+        "dS_pct": -2.8,
+        "dV_pct": 12.1
+      }
+    },
+    "Bright Sky": {
+      "hs_v3": {
+        "dH": 3.2,
+        "dS_pct": -7.1,
+        "dV_pct": -1.5
+      },
+      "hs_pure": {
+        "dH": 3.0,
+        "dS_pct": -2.4,
+        "dV_pct": -0.5
+      }
+    }
+  }
+}

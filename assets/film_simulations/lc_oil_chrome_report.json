@@ -1,0 +1,272 @@
+{
+  "variants": {
+    "oil": {
+      "title": "Leica Oil (M11-P/Q3 Rain & Low-Light)",
+      "bin": "lc_leica_oil_16x16x16.bin",
+      "bytes": 32768,
+      "neutral_diag_G_8bit": [
+        0.0,
+        14.07,
+        26.59,
+        39.73,
+        54.18,
+        69.93,
+        86.93,
+        105.24,
+        124.6,
+        145.09,
+        166.01,
+        187.0,
+        207.05,
+        225.48,
+        240.68,
+        253.44
+      ],
+      "neutral_monotonic": true,
+      "anatomy_17_srgb": {
+        "black": 0.0,
+        "mid_gray_out": 0.4482,
+        "white": 0.9941,
+        "toe": 0.763,
+        "mid": 1.123,
+        "shoulder": 0.967,
+        "max_2nd_diff_17": 0.2193,
+        "max_2nd_diff_17_interior": 0.0669,
+        "chroma_overall": 0.848,
+        "chroma_by_L": {
+          "0.2-0.4": 0.885,
+          "0.4-0.6": 0.906,
+          "0.6-0.8": 0.84,
+          "0.8-1.0": 0.644
+        },
+        "hue_rot_deg": {
+          "Red": -1.2,
+          "Skin": -1.9,
+          "Yellow": -1.8,
+          "Green": 3.1,
+          "Cyan": -5.0,
+          "Blue": -5.9,
+          "Violet": -1.1
+        },
+        "shadow_neutral_max_ab": 0.00093,
+        "highlight_neutral_at_L": {
+          "L": 0.807,
+          "a": 9e-05,
+          "b": -0.00013
+        }
+      },
+      "smoothness_16_adobe": {
+        "max_deviation_neighbor_jump_8bit": 24.659,
+        "p99_deviation_neighbor_jump_8bit": 16.626,
+        "d2_curvature_rms_8bit": 1.637,
+        "max_neutral_axis_cast_8bit": 0.0
+      },
+      "patches_14": {
+        "Warm Skin": {
+          "dH": -1.7,
+          "dS_pct": -12.1,
+          "dV_pct": -3.1
+        },
+        "Fair Skin": {
+          "dH": -2.1,
+          "dS_pct": -27.4,
+          "dV_pct": -0.9
+        },
+        "Honey Wood": {
+          "dH": -0.6,
+          "dS_pct": 21.9,
+          "dV_pct": -11.1
+        },
+        "Anya Pink": {
+          "dH": 0.3,
+          "dS_pct": -9.6,
+          "dV_pct": -4.1
+        },
+        "Anya Yellow": {
+          "dH": -2.4,
+          "dS_pct": -27.7,
+          "dV_pct": -2.8
+        },
+        "Crimson Red": {
+          "dH": -5.7,
+          "dS_pct": 28.3,
+          "dV_pct": -14.2
+        },
+        "Green Leaf": {
+          "dH": 9.8,
+          "dS_pct": -7.1,
+          "dV_pct": -13.0
+        },
+        "Teal Dress": {
+          "dH": -1.5,
+          "dS_pct": 17.7,
+          "dV_pct": -12.8
+        },
+        "Sky Blue": {
+          "dH": -6.6,
+          "dS_pct": 12.1,
+          "dV_pct": -12.0
+        },
+        "Cobalt Bag": {
+          "dH": -9.4,
+          "dS_pct": 33.0,
+          "dV_pct": -19.8
+        },
+        "Sunset Glow": {
+          "dH": -1.5,
+          "dS_pct": -24.5,
+          "dV_pct": -2.8
+        },
+        "Shadow Wood": {
+          "dH": -3.8,
+          "dS_pct": 26.5,
+          "dV_pct": -23.1
+        },
+        "Dark Foliage": {
+          "dH": 8.6,
+          "dS_pct": 39.9,
+          "dV_pct": -28.2
+        },
+        "Bright Sky": {
+          "dH": -4.8,
+          "dS_pct": -22.1,
+          "dV_pct": -4.2
+        }
+      }
+    },
+    "chrome": {
+      "title": "Leica Chrome (Q3 43 -2/3EV Old Money)",
+      "bin": "lc_leica_chrome_16x16x16.bin",
+      "bytes": 32768,
+      "neutral_diag_G_8bit": [
+        7.78,
+        15.63,
+        28.02,
+        41.85,
+        57.04,
+        73.23,
+        90.29,
+        108.35,
+        127.28,
+        146.9,
+        166.7,
+        186.13,
+        204.0,
+        220.25,
+        234.26,
+        246.53
+      ],
+      "neutral_monotonic": true,
+      "anatomy_17_srgb": {
+        "black": 0.006,
+        "mid_gray_out": 0.4597,
+        "white": 0.9674,
+        "toe": 0.79,
+        "mid": 1.086,
+        "shoulder": 0.884,
+        "max_2nd_diff_17": 0.155,
+        "max_2nd_diff_17_interior": 0.0596,
+        "chroma_overall": 0.735,
+        "chroma_by_L": {
+          "0.2-0.4": 0.779,
+          "0.4-0.6": 0.788,
+          "0.6-0.8": 0.741,
+          "0.8-1.0": 0.596
+        },
+        "hue_rot_deg": {
+          "Red": 0.8,
+          "Skin": 0.1,
+          "Yellow": -2.7,
+          "Green": -3.6,
+          "Cyan": -9.7,
+          "Blue": -11.8,
+          "Violet": -1.0
+        },
+        "shadow_neutral_max_ab": 0.00162,
+        "highlight_neutral_at_L": {
+          "L": 0.855,
+          "a": 0.00055,
+          "b": 0.00316
+        }
+      },
+      "smoothness_16_adobe": {
+        "max_deviation_neighbor_jump_8bit": 21.484,
+        "p99_deviation_neighbor_jump_8bit": 14.322,
+        "d2_curvature_rms_8bit": 1.197,
+        "max_neutral_axis_cast_8bit": 2.9267
+      },
+      "patches_14": {
+        "Warm Skin": {
+          "dH": -0.2,
+          "dS_pct": -16.1,
+          "dV_pct": -3.9
+        },
+        "Fair Skin": {
+          "dH": 0.5,
+          "dS_pct": -24.4,
+          "dV_pct": -2.4
+        },
+        "Honey Wood": {
+          "dH": -0.6,
+          "dS_pct": 4.0,
+          "dV_pct": -11.3
+        },
+        "Anya Pink": {
+          "dH": 2.6,
+          "dS_pct": -17.2,
+          "dV_pct": -5.2
+        },
+        "Anya Yellow": {
+          "dH": -1.3,
+          "dS_pct": -29.3,
+          "dV_pct": -3.3
+        },
+        "Crimson Red": {
+          "dH": -1.3,
+          "dS_pct": 12.9,
+          "dV_pct": -11.8
+        },
+        "Green Leaf": {
+          "dH": -11.9,
+          "dS_pct": -21.0,
+          "dV_pct": -12.6
+        },
+        "Teal Dress": {
+          "dH": -5.5,
+          "dS_pct": -10.7,
+          "dV_pct": -11.1
+        },
+        "Sky Blue": {
+          "dH": -7.7,
+          "dS_pct": -4.7,
+          "dV_pct": -15.4
+        },
+        "Cobalt Bag": {
+          "dH": -16.3,
+          "dS_pct": 32.6,
+          "dV_pct": -24.0
+        },
+        "Sunset Glow": {
+          "dH": -0.2,
+          "dS_pct": -26.2,
+          "dV_pct": -4.7
+        },
+        "Shadow Wood": {
+          "dH": -3.1,
+          "dS_pct": 14.4,
+          "dV_pct": -19.2
+        },
+        "Dark Foliage": {
+          "dH": -13.0,
+          "dS_pct": 3.3,
+          "dV_pct": -24.6
+        },
+        "Bright Sky": {
+          "dH": -7.8,
+          "dS_pct": -36.8,
+          "dV_pct": -8.0
+        }
+      }
+    }
+  }
+}
