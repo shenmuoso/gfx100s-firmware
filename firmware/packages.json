@@ -1,5 +1,28 @@
 [
   {
+    "version": "v34-hs-lc",
+    "profile": "ra-fc-hs-lc-xp4-af3-video-native-ram-fast-v34",
+    "archive": "gfx100s-2.13-full-v34-hs-lc.zip",
+    "archive_bytes": 11818461,
+    "github_url": "https://github.com/shenmuoso/gfx100s-firmware/raw/refs/heads/main/firmware/gfx100s-2.13-full-v34-hs-lc.zip",
+    "paired_files": [
+      {
+        "name": "FFINIT.BIN",
+        "bytes": 41096,
+        "sha256": "6ea3235d3d8f1101436ae170afbe52aaf98dc3df77d3566af761a3c4cd1c6ca3",
+        "bytes_equal": true
+      },
+      {
+        "name": "FFBOOT.BIN",
+        "bytes": 37916672,
+        "sha256": "0671343d45bd0401bf56f30ca7163e296bc574c1b4478e777c35ba11de3a618e",
+        "crc32": "0xe672e2a9",
+        "bytes_equal": true
+      }
+    ],
+    "sha256": "ffd9e8cbf497a55dafff7a4a4b1c4c2a5ea60efa824d96a2cb3f9471f083d583"
+  },
+  {
     "version": "v34",
     "profile": "ra-fc-xp4-af3-video-native-ram-fast-v34",
     "archive": "gfx100s-2.13-full-v34.zip",
