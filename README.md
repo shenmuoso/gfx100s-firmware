@@ -4,6 +4,11 @@
 
 **[七牛 CDN 下载 v34（HTTP）](http://cdn.xlxs.top/gfx100s/firmware/gfx100s-2.13-full-v34.zip)** · **[GitHub 下载（HTTPS）](https://github.com/xlxsui/gfx100s-firmware/raw/refs/heads/main/firmware/gfx100s-2.13-full-v34.zip)** · [v34 测试结果](docs/v34.md)
 
+> **本 Fork 扩展：`v34-hs-lc` 四槽位胶片模拟（`RA` + `FC` + `HS` [HS Pure] + `LC` [Leica Oil]）**
+>
+> 在上游 v34 基础上新增 **哈苏 `HS`（HS Pure）** 与 **徕卡 `LC`（Leica Oil）** 两个独立胶片模拟菜单、Q 信息卡片（`13/15`、`14/15`、`15/15`）、顶肩屏位图（`0x158E`／`0x158F`）与独立 EXIF MakerNote（`0x0D00`／`0x0E00`），已通过 Unicorn 10/10 与 `gfx100s-emulator` 全系统实拍验证。
+> **[下载 v34-hs-lc（GitHub HTTPS）](https://github.com/shenmuoso/gfx100s-firmware/raw/refs/heads/main/firmware/gfx100s-2.13-full-v34-hs-lc.zip)** · [技术说明与验证图](docs/v34-hs-lc.md) · [校验清单](docs/v34-hs-lc-manifest.json)
+
 ## 快速使用
 
 1. 备份卡内文件，准备一张 **exFAT** 格式的 SD 卡。下载并解压 v34 完整包（约 11.16 MiB），把 `FFINIT.BIN` 和 `FFBOOT.BIN` 放在卡根目录。

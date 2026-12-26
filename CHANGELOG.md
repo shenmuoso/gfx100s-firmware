@@ -1,5 +1,12 @@
 # 更新记录
 
+## v34-hs-lc — 2026-12-25
+
+- 在 v34（`RA` + `FC`）基础上新增两个独立胶片模拟槽位：**`HS`（HASSELBLAD HNCS / HS Pure）** 与 **`LC`（LEICA OIL）**，完整保留既有对焦、录像与快速启动能力。
+- 整体重定位并扩展设置映射表（`0x014E3124` / `0x014E2F24`）、标志表、全部 10 处菜单表、GVFF 矢量表（33 项）、四语言字符串表（28 项）以及顶肩屏位图（`FC 0x158D`、`HS 0x158E`、`LC 0x158F`），菜单页码更新为 `13/15 HS`、`14/15 LC`、`15/15 ACROS`。
+- 修复 GFX100S 菜单横幅与 Q 卡片跳过精确纯白 `(1.0, 1.0, 1.0, 1.0)` 导致 `HNCS` / `LC` 标题不可见的问题，改为原厂兼容的 `0.976` 与 `w3=0`，并在测试中加入纯白回归校验。
+- 新增 `scripts/build_v34_hs_lc.py`、`src/film_simulations/hs_lc/`、`assets/film_simulations/` 与 `tests/test_v34_hs_lc.py`；通过 Unicorn ARMv7 10/10 与 `gfx100s-emulator` 全系统 8 画面及实拍 JPEG EXIF MakerNote（`HS=0x0D00`、`LC=0x0E00`）验证。详见 [v34-hs-lc 说明](docs/v34-hs-lc.md)。
+
 ## v34
 
 v34 保留第四窗眼点辅助找脸，修复换图后增强搜索被跳过的问题。连续未检出时，中窗补搜从第 12 次左右提前到第 7 次左右。硬件只返回一个尚未发布的候选时，利用下一次请求局部复核。发布配对 BIN 及[逐图、逐段测试](docs/v34.md)。
